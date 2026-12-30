@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="TwoUps">
+<!-- Favicon: eigene Rundung, weil der Browser nicht maskiert -->
+<rect width="1024" height="1024" rx="230" fill="#DC6443"/>
+<g transform="translate(512 512) scale(1.14) translate(-512 -512)">
+<path d="M437 610a209 209 0 0 0 418 0V280a75 75 0 0 0 -150 0V610a59 59 0 0 1 -118 0Z" fill="#111111"/>
+<path d="M244 516V610a134 134 0 0 0 268 0V398" fill="none" stroke="#FFFFFF" stroke-width="150" stroke-linecap="round"/>
+</g>
+</svg>
